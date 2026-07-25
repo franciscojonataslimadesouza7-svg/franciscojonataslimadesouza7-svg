@@ -8,8 +8,9 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou **Francisco Jonatas**, estudante de **Ciência da Computação**.  
+Sou **Francisco Jonatas**, estudante de **Ciência da Computação** na **Faculdade Católica da Paraíba**.  
 Tenho interesse e estou aprendendo muitas linguagens de programação. No momento tenho um conhecimento muito bom de **Python**, e estou adentrando em **Java** com Programação Orientada a Objetos. Também utilizo essas linguagens para desenvolver projetos acadêmicos e pessoais.  
+
 
 🎯 **Objetivos**  
 - Aprofundar meus conhecimentos, conhecer mais sobre a área de desenvolvimento de software e adentrar muito mais no mundo da tecnologia.  
