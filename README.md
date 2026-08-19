@@ -62,7 +62,7 @@ Tenho interesse e estou aprendendo muitas linguagens de programação. No moment
   [FazendaSertao](https://github.com/franciscojonataslimadesouza7-svg/FazendaSertao)  
   Sistema de gestão agropecuária em **Python**, voltado para agricultores e clientes da agropecuária.
   
-- ![html](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) - ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+- ![html](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)  ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 - [Projeto-Hamburgueria](https://github.com/franciscojonataslimadesouza7-svg/Projeto-Hamburgueria.git)
   
