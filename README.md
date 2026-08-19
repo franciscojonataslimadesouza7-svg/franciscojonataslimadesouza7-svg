@@ -48,19 +48,20 @@ Tenho interesse e estou aprendendo muitas linguagens de programação. No moment
 
 ---
 
-## 🚀 Projetos em destaque
+##🚀 Projetos em destaque
+https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white  
+Hamburgueria-  
+Sistema em Python para gerenciamento de pedidos em uma hamburgueria.
 
-- ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-  [Hamburgueria-](https://github.com/franciscojonataslimadesouza7-svg/Hamburgueria-)  
-  Sistema em **Python** para gerenciamento de pedidos em uma hamburgueria.
+https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white  
+Programa-aoorientadaaobjetos  
+Exercícios e exemplos de Programação Orientada a Objetos em Java.
 
-- ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)  
-  [Programa-aoorientadaaobjetos](https://github.com/franciscojonataslimadesouza7-svg/Programa-aoorientadaaobjetos)  
-  Exercícios e exemplos de **Programação Orientada a Objetos** em Java.
+https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white  
+FazendaSertao  
+Sistema de gestão agropecuária em Python, voltado para agricultores e clientes da agropecuária.
 
-- ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-  [FazendaSertao](https://github.com/franciscojonataslimadesouza7-svg/FazendaSertao)  
-  Sistema de gestão agropecuária em **Python**, voltado para agricultores e clientes da agropecuária.]
-
-  - ![html] [Css](https://github.com/franciscojonataslimadesouza7-svg/Projeto-Hamburgueria.git)
-  - Interface de uma Hamburgueria desenvolvida com HTML e CSS.
+https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white  
+https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white  
+Projeto-Hamburgueria  
+Interface de uma Hamburgueria desenvolvida com HTML e CSS.
